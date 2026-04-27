@@ -1,0 +1,154 @@
+{
+  "personal": {
+    "name": "Akshay Ghodke",
+    "title": "Full Stack Developer",
+    "taglines": ["Building digital experiences.", "Crafting scalable systems.", "Turning ideas into reality."],
+    "bio": "I'm a passionate developer with a love for creating beautiful, performant web applications. I specialize in modern JavaScript ecosystems and love pushing the boundaries of what's possible on the web.",
+    "location": "Pune, India",
+    "email": "aghodke1996@gmail.com",
+    "resumeUrl": "/resume.pdf",
+    "avatar": "https://avatars.githubusercontent.com/u/0",
+    "social": {
+      "github": "https://github.com/akshay1996-bit",
+      "linkedin": "https://linkedin.com/in/yourusername",
+      "twitter": "https://x.com/akshayg7a"
+    },
+    "stats": [
+      { "label": "Years Experience", "value": "5+" },
+      { "label": "Projects Shipped", "value": "20+" },
+      { "label": "Happy Clients", "value": "15+" },
+      { "label": "Open Source Stars", "value": "500+" }
+    ]
+  },
+  "skills": [
+    {
+      "category": "Frontend",
+      "icon": "🎨",
+      "items": [
+        { "name": "React / Next.js", "level": 92 },
+        { "name": "TypeScript", "level": 88 },
+        { "name": "Three.js / WebGL", "level": 75 },
+        { "name": "Tailwind CSS", "level": 95 }
+      ]
+    },
+    {
+      "category": "Backend",
+      "icon": "⚙️",
+      "items": [
+        { "name": "Node.js / Express", "level": 85 },
+        { "name": "PostgreSQL", "level": 80 },
+        { "name": "GraphQL", "level": 72 },
+        { "name": "Redis", "level": 68 }
+      ]
+    },
+    {
+      "category": "DevOps & Tools",
+      "icon": "🛠️",
+      "items": [
+        { "name": "Docker / K8s", "level": 70 },
+        { "name": "AWS / GCP", "level": 75 },
+        { "name": "Git & CI/CD", "level": 90 },
+        { "name": "Figma", "level": 65 }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Project Alpha",
+      "description": "A full-stack SaaS platform for real-time collaboration with live cursors, presence indicators, and conflict-free editing.",
+      "image": "",
+      "tags": ["React", "Node.js", "WebSockets", "PostgreSQL"],
+      "github": "https://github.com/yourusername/project-alpha",
+      "live": "https://project-alpha.dev",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Project Beta",
+      "description": "An AI-powered code review tool that integrates with GitHub PRs to provide automated feedback and security scanning.",
+      "image": "",
+      "tags": ["Python", "FastAPI", "OpenAI", "GitHub API"],
+      "github": "https://github.com/yourusername/project-beta",
+      "live": "",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Project Gamma",
+      "description": "3D data visualisation dashboard built with Three.js and D3, rendering millions of data points in real time.",
+      "image": "",
+      "tags": ["Three.js", "D3.js", "React", "WebGL"],
+      "github": "https://github.com/yourusername/project-gamma",
+      "live": "https://project-gamma.dev",
+      "featured": true
+    },
+    {
+      "id": 4,
+      "title": "Project Delta",
+      "description": "E-commerce platform with AR try-on feature, real-time inventory, and Stripe-powered checkout.",
+      "image": "",
+      "tags": ["Next.js", "Stripe", "Prisma", "AR.js"],
+      "github": "https://github.com/yourusername/project-delta",
+      "live": "",
+      "featured": false
+    },
+    {
+      "id": 5,
+      "title": "Project Epsilon",
+      "description": "Open-source CLI toolkit for scaffolding microservices with Docker Compose, monitoring, and logging out of the box.",
+      "image": "",
+      "tags": ["Go", "Docker", "Prometheus", "CLI"],
+      "github": "https://github.com/yourusername/project-epsilon",
+      "live": "",
+      "featured": false
+    },
+    {
+      "id": 6,
+      "title": "Project Zeta",
+      "description": "Mobile-first budgeting app with ML-based expense categorisation and smart savings recommendations.",
+      "image": "",
+      "tags": ["React Native", "Python", "TensorFlow", "SQLite"],
+      "github": "https://github.com/yourusername/project-zeta",
+      "live": "",
+      "featured": false
+    }
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "company": "Acme Corp",
+      "role": "Senior Frontend Engineer",
+      "period": "Jan 2023 – Present",
+      "location": "Remote",
+      "description": "Led the rebuild of the core dashboard from Angular to React, reducing bundle size by 40% and improving Lighthouse scores from 62 to 96. Mentored a team of 4 junior developers.",
+      "tech": ["React", "TypeScript", "GraphQL", "Storybook"]
+    },
+    {
+      "id": 2,
+      "company": "TechStartup Inc",
+      "role": "Full Stack Developer",
+      "period": "Jun 2021 – Dec 2022",
+      "location": "New York, USA",
+      "description": "Built and shipped 3 customer-facing products from 0 to 1. Designed the backend microservices architecture handling 50k daily active users. Integrated third-party payment and analytics systems.",
+      "tech": ["Node.js", "React", "PostgreSQL", "AWS", "Docker"]
+    },
+    {
+      "id": 3,
+      "company": "Digital Agency Co",
+      "role": "Junior Web Developer",
+      "period": "Feb 2020 – May 2021",
+      "location": "New York, USA",
+      "description": "Developed custom WordPress themes and React micro-apps for 10+ client projects across finance, retail, and healthcare sectors.",
+      "tech": ["React", "WordPress", "PHP", "MySQL"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT Academy of Engineering",
+      "degree": "Bachelor of Engineering",
+      "period": "1024 – 2018",
+      "gpa": "3.8 / 4.0"
+    }
+  ]
+}
